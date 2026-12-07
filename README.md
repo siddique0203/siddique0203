@@ -1,12 +1,11 @@
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F80ED,50:6C47FF,100:9B51E0&height=190&section=header" width="100%" alt=""/>
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FFFFFF&text=Md%20Abu%20Bakar%20Siddique&height=100&fontSize=55&bold=true" alt="Md Abu Bakar Siddique"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Quality+First%2C+Always+%E2%9C%85;Manual+%7C+API+%7C+Mobile+%7C+Automation;Testing+Real-World+Android+%26+iOS+Apps;Finding+Bugs.+Improving+Software+Quality." alt="Typing SVG"/>
-
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=Support+%26+Software+Quality+Assurance;Manual+%7C+API+%7C+Mobile+%7C+Automation;Testing+Real-World+Android+%26+iOS+Apps;Finding+Bugs.+Improving+Software+Quality." alt="Typing SVG"/>
 
 <a href="https://siddique.page.gd"><img src="https://img.shields.io/badge/Portfolio-2F80ED?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 <a href="https://linkedin.com/in/siddique0203"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -18,9 +17,9 @@
 <table width="100%">
 <tr>
 <td align="center" width="25%"><h2>🎓</h2><b>B.Sc. CSE</b><br/><sub>AIUB · 2026</sub></td>
-<td align="center" width="25%"><h2>💼</h2><b>QA Intern</b><br/><sub>EWN Bangladesh Ltd.</sub></td>
-<td align="center" width="25%"><h2>📱</h2><b>4 Live Projects</b><br/><sub>Android · iOS · Web</sub></td>
-<td align="center" width="25%"><h2>🧪</h2><b>Focus</b><br/><sub>Mobile · API · Analytics</sub></td>
+<td align="center" width="25%"><h2>💼</h2><b>Support & QA</b><br/><sub>EWN Bangladesh Ltd.</sub></td>
+<td align="center" width="25%"><h2>📱</h2><b>4 Projects</b><br/><sub>Android · iOS · Web</sub></td>
+<td align="center" width="25%"><h2>🧪</h2><b>Focus</b><br/><sub>QA · API · Automation</sub></td>
 </tr>
 </table>
 
@@ -37,6 +36,7 @@
 <br/>
 
 <!-- ═══════════════ EXPERIENCE ═══════════════ -->
+
 <div align="center">
 
 ## Experience
@@ -49,6 +49,12 @@
 
 <br/>
 
+<div align="center">
+
+**Working across software quality assurance, technical support, and real-world product testing.**
+
+</div>
+
 <table width="100%">
 <tr>
 <td width="25%" valign="top" align="center">
@@ -56,7 +62,7 @@
 <h3>🚗 FuelTrackr</h3>
 <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
 <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white"/>
-<br/><sub>QA · Analytics · Release</sub>
+<br/><sub>Fuel Management · QA</sub>
 <br/><br/>
 <div align="left">
 🧪 Functional & Regression<br/>
@@ -67,6 +73,7 @@
 🚀 TestFlight & Releases
 </div>
 </td>
+
 <td width="25%" valign="top" align="center">
 
 <h3>📸 Recall</h3>
@@ -74,14 +81,15 @@
 <br/><sub>Screenshot Organizer · QA</sub>
 <br/><br/>
 <div align="left">
-🧪 End-to-End & Release<br/>
+🧪 End-to-End & Regression<br/>
 🔥 Firebase DebugView<br/>
 🔐 Consent & Privacy<br/>
 🗑️ Erase All Data<br/>
-♿ Accessibility<br/>
-💥 Crashlytics Setup
+♿ Accessibility Testing<br/>
+💥 Crashlytics Monitoring
 </div>
 </td>
+
 <td width="25%" valign="top" align="center">
 
 <h3>🌍 SIAVY</h3>
@@ -95,23 +103,24 @@
 👥 Customer & Guide Flows<br/>
 🧾 Booking & Checkout<br/>
 🌐 Arabic & Currency<br/>
-📝 Client Review Docs<br/>
+📝 Client Review Documents<br/>
 🖼️ Release Notes & Graphics
 </div>
 </td>
+
 <td width="25%" valign="top" align="center">
 
 <h3>📹 LIMO</h3>
 <img src="https://img.shields.io/badge/UXCam-6C47FF?style=flat-square"/>
 <img src="https://img.shields.io/badge/Mobile-0077B5?style=flat-square"/>
-<br/><sub>UXCam Monitoring · QA</sub>
+<br/><sub>UX Analytics · Monitoring</sub>
 <br/><br/>
 <div align="left">
 📅 Weekly Session Reviews<br/>
 🎥 Recording Analysis<br/>
 🖱️ Interaction Insights<br/>
 🐞 Issue Investigation<br/>
-📈 Quality Monitoring
+📈 User Experience Monitoring
 </div>
 </td>
 </tr>
@@ -120,6 +129,7 @@
 <br/>
 
 <!-- ═══════════════ SKILLS ═══════════════ -->
+
 <div align="center">
 
 ## Skills
@@ -138,8 +148,10 @@
 <img src="https://img.shields.io/badge/End--to--End-1ABC9C?style=flat-square"/>
 <img src="https://img.shields.io/badge/Bug_Reporting-EB5757?style=flat-square"/>
 <img src="https://img.shields.io/badge/SDLC_%26_STLC-6C47FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Test_Documentation-34495E?style=flat-square"/>
 </td>
 </tr>
+
 <tr>
 <td align="center"><b>📱 Mobile</b></td>
 <td>
@@ -152,6 +164,7 @@
 <img src="https://img.shields.io/badge/Accessibility-27AE60?style=flat-square"/>
 </td>
 </tr>
+
 <tr>
 <td align="center"><b>🔌 API & Automation</b></td>
 <td>
@@ -161,6 +174,7 @@
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
 </td>
 </tr>
+
 <tr>
 <td align="center"><b>📊 Analytics & Release</b></td>
 <td>
@@ -173,10 +187,23 @@
 <img src="https://img.shields.io/badge/App_Store_Connect-0D96F6?style=flat-square&logo=appstore&logoColor=white"/>
 </td>
 </tr>
+
+<tr>
+<td align="center"><b>🛠️ Tools</b></td>
+<td>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+</td>
+</tr>
+
 <tr>
 <td align="center"><b>💻 Development</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=cpp,cs,java,py,js,php,dotnet,html,css,mysql,git,github,jira,vscode,visualstudio,arduino&perline=16" alt="Dev stack"/>
+<img src="https://skillicons.dev/icons?i=cpp,cs,java,py,js,php,dotnet,html,css,mysql,git,github,jira,vscode,visualstudio&perline=15" alt="Development stack"/>
 </td>
 </tr>
 </table>
@@ -184,6 +211,7 @@
 <br/>
 
 <!-- ═══════════════ PROJECTS ═══════════════ -->
+
 <div align="center">
 
 ## Projects
@@ -192,41 +220,38 @@
 
 <table width="100%">
 <tr>
-<td align="center" width="20%" valign="top">
+<td align="center" width="25%" valign="top">
 <h2>🩺</h2>
 <b>SymptoGuard</b><br/>
-<sub>ML Disease Detection</sub><br/><br/>
-<img src="https://img.shields.io/badge/ML-9B51E0?style=flat-square"/>
+<sub>ML-Based Disease Prediction</sub><br/><br/>
+<img src="https://img.shields.io/badge/Machine_Learning-9B51E0?style=flat-square"/>
 <img src="https://img.shields.io/badge/SHAP-2F80ED?style=flat-square"/><br/>
-<sub>📄 ICAII Accepted</sub>
+<sub>📄 ACDSA · IEEE Accepted</sub><br/><br/>
+<a href="https://github.com/siddique0203/SymptoGuard">GitHub Repository</a>
 </td>
-<td align="center" width="20%" valign="top">
+
+<td align="center" width="25%" valign="top">
 <h2>🧪</h2>
 <b>Crafty QA</b><br/>
-<sub>Test Cases & Defects</sub><br/><br/>
-<img src="https://img.shields.io/badge/Manual-27AE60?style=flat-square"/>
-<img src="https://img.shields.io/badge/Functional-EB5757?style=flat-square"/>
+<sub>Test Cases & Defect Management</sub><br/><br/>
+<img src="https://img.shields.io/badge/Manual_QA-27AE60?style=flat-square"/>
+<img src="https://img.shields.io/badge/Functional_Testing-EB5757?style=flat-square"/>
 </td>
-<td align="center" width="20%" valign="top">
+
+<td align="center" width="25%" valign="top">
 <h2>🚚</h2>
 <b>Shifting Service</b><br/>
 <sub>Management System</sub><br/><br/>
 <img src="https://img.shields.io/badge/ASP.NET_Core-6C47FF?style=flat-square"/>
 <img src="https://img.shields.io/badge/EF_Core-6DB33F?style=flat-square"/>
 </td>
-<td align="center" width="20%" valign="top">
+
+<td align="center" width="25%" valign="top">
 <h2>🔌</h2>
-<b>Web API</b><br/>
-<sub>RESTful Endpoints</sub><br/><br/>
-<img src="https://img.shields.io/badge/REST-000000?style=flat-square"/>
+<b>ASP.NET Core Web API</b><br/>
+<sub>Three-Tier Architecture</sub><br/><br/>
+<img src="https://img.shields.io/badge/REST_API-000000?style=flat-square"/>
 <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square"/>
-</td>
-<td align="center" width="20%" valign="top">
-<h2>🤖</h2>
-<b>Robotics</b><br/>
-<sub>Robo Soccer · RC Bot</sub><br/><br/>
-<img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/>
-<img src="https://img.shields.io/badge/ESP32-000000?style=flat-square"/>
 </td>
 </tr>
 </table>
@@ -234,16 +259,19 @@
 <br/>
 
 <!-- ═══════════════ LEARNING ═══════════════ -->
+
 <div align="center">
 
-## Learning
+## Currently Exploring
 
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
 <img src="https://img.shields.io/badge/Advanced_Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
 <img src="https://img.shields.io/badge/API_Automation-FF6C37?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SQL_for_QA-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Performance_Testing-EB5757?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 
 <br/><br/>
 
